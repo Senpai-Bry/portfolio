@@ -41,46 +41,31 @@
         </ul>
       </div>
 
-      <!-- The arrangement: each career enters on its own track and keeps playing -->
+      <!-- Then and now: drag the handle to go from under the hood to the app.
+           Swap the "now" image for a photo of you at your desk later if you want. -->
       <div class="wrap">
-        <figure class="arrangement" aria-labelledby="arr-title">
-          <figcaption class="arr-head">
-            <h2 id="arr-title">How the parts came in</h2>
-            <p>Like tracks in a song, each career came in one at a time. None of them stopped playing.</p>
-          </figcaption>
+        <figure class="compare" id="compare" style="--pos:64%">
+          <img class="scene before" src="images/bry-under-the-hood.webp" width="1600" height="1000"
+               alt="Bryan leaning into an open engine bay, working on a car in a garage.">
+          <img class="scene after" src="images/vantage-01-explore-feed-desktop.webp" width="1600" height="1000"
+               alt="Vantage, the web app Bryan built: zone cards with photos beside a map of the Charleston area.">
 
-          <div class="stage">
-          <div class="ruler" aria-hidden="true"><span>Then</span><span>Now</span></div>
-
-          <ol class="tracks">
-            <li class="track" style="--start:1; --c:var(--music)">
-              <div class="clip"><b>Musician</b><span>Build in layers and listen for what's off.</span></div>
-            </li>
-            <li class="track" style="--start:2; --c:var(--mech)">
-              <div class="clip"><b>Diesel tech and parts, 13 years</b><span>Read the symptom, rule things out, fix the real fault.</span></div>
-            </li>
-            <li class="track" style="--start:3; --c:var(--dance)">
-              <div class="clip"><b>Dancer</b><span>Toured internationally and led a crew of 30.</span></div>
-            </li>
-            <li class="track" style="--start:4; --c:var(--photo)">
-              <div class="clip"><b>Photographer</b><span>Find the frame in a place.</span></div>
-            </li>
-            <li class="track now" style="--start:5; --c:var(--accent)">
-              <div class="clip"><b>Web developer</b><span>All of it, together.</span></div>
-            </li>
-          </ol>
-          <div class="playhead" aria-hidden="true"></div>
-          </div>
+          <span class="tag tag-before" aria-hidden="true">Then: under the hood</span>
+          <span class="tag tag-after" aria-hidden="true">Now: building Vantage</span>
+          <span class="handle" aria-hidden="true"></span>
+          <label class="visually-hidden" for="compare-range">Drag to compare then and now</label>
+          <input id="compare-range" type="range" min="0" max="100" value="64">
+          <figcaption>Same hands, same habits: find the fault, fix it, test it.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
+    <!-- ============ PROJECTS: written up like shop repair orders ============ -->
     <section class="section" id="projects">
       <div class="wrap">
         <div class="section-head">
           <h2>Selected work</h2>
-          <p>Live apps I designed, built and deployed on my own.</p>
+          <p>Every project written up like a shop repair order: complaint, cause, correction.</p>
         </div>
 
         <article class="feature">
@@ -88,14 +73,15 @@
             <img src="images/vantage-02-turf-map-desktop.webp" width="1600" height="1000"
                  alt="Vantage turf map: two zones in North Charleston shaded orange, their borders following real streets.">
           </a>
-          <div class="feature-body">
+          <div class="ro">
+            <div class="ro-top"><span>Repair order 001</span><span class="stamp">Live</span></div>
             <h3>Vantage</h3>
-            <p class="lede">Street photography as a turf war. Take the best photo at a real landmark and the spot is yours until someone shoots a better one.</p>
-            <dl class="glance">
-              <div><dt>Problem</dt><dd>Photo apps reward followers, not getting out into your own city.</dd></div>
-              <div><dt>What I built</dt><dd>Street-based map zones from OpenStreetMap, a GPS check, voting and server-side rules nobody can cheat.</dd></div>
-              <div><dt>Stack</dt><dd>Node.js, Express, SQLite, Leaflet</dd></div>
+            <dl class="ccc">
+              <div><dt>Complaint</dt><dd>Photographers stop going out to shoot. Photo apps reward follower counts, not getting out into your own city.</dd></div>
+              <div><dt>Cause</dt><dd>No local, friendly competition. Nothing gives you a reason to go claim a spot.</dd></div>
+              <div><dt>Correction</dt><dd>Turned the city into turf. Zones follow real streets from OpenStreetMap, a GPS check proves you're there, the community votes, and every rule runs on the server so nobody can cheat.</dd></div>
             </dl>
+            <ul class="stack" aria-label="Built with"><li>Node.js</li><li>Express</li><li>SQLite</li><li>Leaflet</li></ul>
             <div class="links">
               <a class="button" href="vantage.html">Read the case study</a>
               <a href="https://vantageturf.com">vantageturf.com</a>
@@ -104,31 +90,44 @@
           </div>
         </article>
 
-        <div class="more">
-          <article class="project">
-            <h3>Mech Relay</h3>
-            <!-- TODO (Bry): replace this line with a one-sentence description of Mech Relay -->
-            <p>Live at mechrelay.dev. Case study coming soon.</p>
-            <div class="links"><a href="https://mechrelay.dev">Visit mechrelay.dev</a></div>
-          </article>
-          <article class="project planned">
+        <article class="ro ro-wide">
+          <div class="ro-top"><span>Repair order 002</span><span class="stamp">Live</span></div>
+          <h3>Mech Relay</h3>
+          <dl class="ccc">
+            <div><dt>Complaint</dt><dd>Mechanic forums are old, slow and hard to use on a phone. When you're stuck on a car, waiting hours for a reply doesn't help.</dd></div>
+            <div><dt>Cause</dt><dd>Nobody built a modern help tool for techs working from a phone in the bay.</dd></div>
+            <div><dt>Correction</dt><dd>Built a Stack Overflow for mechanics. Post a repair question, get an instant AI diagnostic checklist, then real techs reply. I deployed it on my own Linux server with HTTPS.</dd></div>
+          </dl>
+          <ul class="stack" aria-label="Built with"><li>React</li><li>Node.js</li><li>Express</li><li>SQLite</li><li>Claude API</li></ul>
+          <div class="links">
+            <a href="https://mechrelay.dev">Visit mechrelay.dev</a>
+            <!-- TODO (Bry): once the repo is public, add:
+            <a href="https://github.com/Senpai-Bry/MechRelay">Code</a>
+            -->
+          </div>
+        </article>
+
+        <div class="open-orders">
+          <article class="ro open">
+            <div class="ro-top"><span>Repair order 003</span><span class="stamp">Open</span></div>
             <h3>Project three</h3>
-            <p>In development.</p>
+            <p>In the bay now.</p>
           </article>
-          <article class="project planned">
+          <article class="ro open">
+            <div class="ro-top"><span>Repair order 004</span><span class="stamp">Open</span></div>
             <h3>Project four</h3>
-            <p>In development.</p>
+            <p>Next on the schedule.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============ PROCESS ============ -->
-    <section class="section band" id="process">
+    <section class="section shop" id="process">
       <div class="wrap">
         <div class="section-head">
           <h2>How I work</h2>
-          <p>The same four steps I used in the shop, applied to code.</p>
+          <p>Straight from the shop floor: the same four steps, applied to code.</p>
         </div>
         <ol class="process">
           <li><b>Diagnose</b><p>Start with the symptom. Reproduce the bug or pin down what the user actually needs.</p></li>
@@ -159,10 +158,12 @@
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Let's talk</h2>
-          <p>The fastest way to reach me.</p>
-        </div>
+        <h2>Let's build something.</h2>
+        <dl class="ccc ccc-dark">
+          <div><dt>Complaint</dt><dd>Your team needs a junior developer who can troubleshoot.</dd></div>
+          <div><dt>Cause</dt><dd>You haven't met Bryan yet.</dd></div>
+          <div><dt>Correction</dt><dd>Reach out below.</dd></div>
+        </dl>
         <ul class="contact-list">
           <li><a href="https://github.com/Senpai-Bry">GitHub <span>Senpai-Bry</span></a></li>
           <li><a href="https://www.linkedin.com/in/bryan-hurst86">LinkedIn <span>bryan-hurst86</span></a></li>
@@ -178,5 +179,27 @@
     <div class="wrap">Bryan Hurst, 2026. Built with plain HTML and CSS.</div>
   </footer>
 
+  <script>
+  {
+    const box = document.getElementById('compare');
+    const range = document.getElementById('compare-range');
+    const set = v => box.style.setProperty('--pos', v + '%');
+    range.addEventListener('input', () => set(range.value));
+
+    // A small nudge on load so people see the handle moves.
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still) {
+      const keys = [64, 76, 52, 64];
+      let i = 0;
+      const step = () => {
+        if (range.dataset.touched) return;
+        set(keys[i]); range.value = keys[i];
+        if (++i < keys.length) setTimeout(step, 420);
+      };
+      ['pointerdown', 'keydown'].forEach(e => range.addEventListener(e, () => range.dataset.touched = '1'));
+      setTimeout(step, 900);
+    }
+  }
+  </script>
 </body>
 </html>
