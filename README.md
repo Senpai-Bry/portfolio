@@ -12,7 +12,7 @@ Plain HTML and CSS. No build step and nothing to install.
 Search the files for `TODO` to find these:
 1. `index.html`: a one-sentence description of Mech Relay
 2. `index.html`: your email and LinkedIn in the Contact section
-3. `vantage.html`: the yellow box in "My role". Write the hand-written vs. AI-written split in your own words, then delete the box
+3. `vantage.html`: the end of "My role". Under the `TODO` line, add a `<p>...</p>` with the hand-written vs. AI-written split in your own words. Nothing shows on the site until you do
 
 ## Preview on your computer
 Double-click `index.html` to open it in your browser.
